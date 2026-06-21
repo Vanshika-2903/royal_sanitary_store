@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Sanitary Store | Admin Login</title>
+    <!-- Base styles for the premium luxury design system -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Specific styling for the login card center positioning -->
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <!-- Subtle background glowing element to add expensive depth -->
+        <div class="login-glow"></div>
+
+        <div class="glass-panel login-card">
+            
+            <div class="login-logo">
+                <i class="fa-solid fa-store"></i> RSS
+            </div>
+            <p class="login-subtitle">Secure Admin Portal</p>
+
+            <form class="login-form" onsubmit="handleLogin(event)">
+                
+                <div class="form-group">
+                    <label for="username">Username or Email</label>
+                    <input type="text" id="username" required placeholder="admin@royalsanitary.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+
+                <div class="forgot-password">
+                    <a href="#">Forgot your password?</a>
+                </div>
+
+                <!-- We mimic a login action by routing directly to the index.html dashboard upon success -->
+                <button type="submit" class="btn-primary login-btn">
+                    <i class="fa-solid fa-right-to-bracket"></i> Sign In
+                </button>
+
+            </form>
+
+            <a href="home.html" class="return-home">
+                <i class="fa-solid fa-arrow-left"></i> Return to Homepage
+            </a>
+
+        </div>
+    </div>
+
+    <script>
+        function handleLogin(event) {
+            event.preventDefault();
+            const email = document.getElementById('username').value.trim();
+            const password = document.getElementById('password').value.trim();
+            
+            if (email === 'shaauryambst@gmail.com' && password === 'Shaurya@1234') {
+                localStorage.setItem('isLoggedIn', 'true');
+                window.location.href = 'index.html';
+            } else {
+                alert('Invalid email or password. Access is restricted to the owner.');
+            }
+        }
+    </script>
+</body>
+</html>

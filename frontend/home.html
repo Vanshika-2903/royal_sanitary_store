@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Sanitary Store | Luxury Collections</title>
+    <meta name="description" content="Premium sanitaryware, tiles, and pipes for the modern household.">
+    <!-- Base styles for the theme logic -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Home specific styles -->
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="top-nav">
+        <div class="nav-logo">
+            <i class="fa-solid fa-store"></i> Royal Sanitary
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="index.html">Billing Dashboard</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Premium Sanitary & Tile Solutions</h1>
+                <p>Elevate your spaces with our world-class luxury sanitaryware, elegant tiles, and durable plumbing solutions. Unmatched quality meets exceptional design.</p>
+                <a href="#products" class="btn-primary hero-btn">Explore Collections</a>
+            </div>
+            
+            <div class="hero-login">
+                <div class="glass-panel login-card" style="margin: 0 auto; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+                    <div class="login-logo">
+                        <i class="fa-solid fa-store"></i> RSS Portal
+                    </div>
+                    <p class="login-subtitle">Secure Admin Access</p>
+                    <form class="login-form" onsubmit="handleLogin(event)">
+                        <div class="form-group">
+                            <label for="username">Username or Email</label>
+                            <input type="text" id="username" required placeholder="admin@royalsanitary.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" required placeholder="••••••••">
+                        </div>
+                        <div class="forgot-password">
+                            <a href="#">Forgot your password?</a>
+                        </div>
+                        <button type="submit" class="btn-primary login-btn">
+                            <i class="fa-solid fa-right-to-bracket"></i> Sign In
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Collections -->
+    <section id="products" class="featured-section">
+        <h2 class="section-title">Our Collections</h2>
+        <div class="featured-grid">
+            
+            <div class="glass-panel feature-card">
+                <i class="fa-solid fa-layer-group feature-icon"></i>
+                <h3>Premium Tiles</h3>
+                <p>Discover our exclusive range of imported and domestic floor and wall tiles designed for the modern home. From sleek marbles to textured ceramics.</p>
+                <a href="index.html" class="btn-secondary">View Products</a>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <i class="fa-solid fa-bath feature-icon"></i>
+                <h3>Sanitaryware</h3>
+                <p>Transform your bathrooms with our high-end, contemporary washbasins, WCs, and luxury bath fittings. Engineered for comfort and aesthetics.</p>
+                <a href="index.html" class="btn-secondary">View Products</a>
+            </div>
+
+            <div class="glass-panel feature-card">
+                <i class="fa-solid fa-wrench feature-icon"></i>
+                <h3>Pipes & Fittings</h3>
+                <p>Industrial-grade PVC, UPVC, and CPVC piping solutions ensuring lifetime durability and leak-proof performance tailored for complex architectures.</p>
+                <a href="index.html" class="btn-secondary">View Products</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Royal Sanitary Store</h3>
+                <p>Setting the standard in luxury home building materials. Experience the perfect intersection of art and engineering.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-phone"></i> +91 9792192200</p>
+                <p><i class="fa-solid fa-envelope"></i> malhotrashauryambst@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Royal Sanitary Store, Gandhi Nagar Basti</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Royal Sanitary Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleLogin(event) {
+            event.preventDefault();
+            const user = event.target.querySelector('#username').value.trim();
+            const pass = event.target.querySelector('#password').value;
+            if (user === 'shaauryambst@gmail.com' && pass === 'Shaurya@1234') {
+                localStorage.setItem('isLoggedIn', 'true');
+                window.location.href = 'index.html';
+            } else {
+                alert('Invalid credentials. Only the owner can access this section.');
+            }
+        }
+    </script>
+</body>
+</html>
